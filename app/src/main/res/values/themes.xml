@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.GitarTrack" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/gt_black</item>
+        <item name="android:statusBarColor">@color/gt_black</item>
+        <item name="android:navigationBarColor">@color/gt_black</item>
+        <item name="android:colorAccent">@color/gt_orange</item>
+    </style>
+</resources>
